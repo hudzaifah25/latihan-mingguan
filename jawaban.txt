@@ -1,0 +1,2 @@
+3. Jika ternyata kamu ingin membatalkan proses merge ini sepenuhnya dan kembali ke kondisi sebelum konflik terjadi, perintah apa yang harus dalankan?
+klo kita ingin kembali maka kita menggunakan kata perintah git merge --abort.
